@@ -1,63 +1,49 @@
 
-# ==========================================
-# PYTHON ENVIRONMENT
-# ==========================================
+# Python environments
 venv/
 .venv/
 env/
 ENV/
 
-# ==========================================
-# PYTHON CACHE FILES
-# ==========================================
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
 
-# ==========================================
-# JUPYTER NOTEBOOK
-# ==========================================
+# Jupyter
 .ipynb_checkpoints/
 
-# ==========================================
-# DATASETS - DO NOT UPLOAD TO GITHUB
-# ==========================================
+# Raw source data
 data/raw/
-data/processed/
-*.parquet
-*.csv
 
-# ==========================================
-# TEMPORARY AND LOG FILES
-# ==========================================
+# Processed data (keep CSV files in Git)
+data/processed/*
+!data/processed/
+!data/processed/*.csv
+
+# Logs and temporary files
 *.log
+*.tmp
+~$*
 .DS_Store
 Thumbs.db
-*.tmp
+desktop.ini
 
-# ==========================================
-# ENVIRONMENT VARIABLES AND SECRETS
-# ==========================================
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# ==========================================
-# IDE SETTINGS
-# ==========================================
+# IDE settings
 .vscode/
 .idea/
 
-# ==========================================
-# PYTHON TESTING AND COVERAGE
-# ==========================================
+# Testing and coverage
 .pytest_cache/
 .coverage
 htmlcov/
 
-# ==========================================
-# MODEL AND LARGE BINARY FILES
-# ==========================================
+# Model files
 *.pkl
 *.joblib
 *.h5
