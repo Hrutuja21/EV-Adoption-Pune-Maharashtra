@@ -34,6 +34,35 @@ The analysis combines data preprocessing, exploratory analysis, SQL-based analys
 | Notebook | Jupyter Notebook |
 | Version Control | Git & GitHub |
 
+## 🗄️ SQL Analysis
+
+SQL was used to answer key business questions and analyze EV registration patterns across Pune and Pimpri-Chinchwad.
+
+The analysis includes seven queries:
+
+| No. | Business Question |
+|---|---|
+| 1 | What are the total EV registrations by RTO? |
+| 2 | How have EV registrations changed year by year? |
+| 3 | How does 2026 YTD performance compare with 2025? |
+| 4 | What are the monthly EV registration trends? |
+| 5 | How do monthly registrations compare between 2025 and 2026? |
+| 6 | How are registrations distributed across EV fuel categories? |
+| 7 | What is the combined YTD growth across both RTOs? |
+
+### Key SQL Results
+
+| Metric | Result |
+|---|---:|
+| Combined 2025 YTD registrations | 37,891 |
+| Combined 2026 YTD registrations | 48,336 |
+| Increase in registrations | 10,445 |
+| Combined YTD growth | **27.57%** |
+
+**SQL Concepts Used:** `SELECT`, `SUM()`, `GROUP BY`, `ORDER BY`, `ROUND()`, `NULLIF()` and column aliases.
+
+**SQL Script:** [`sql/ev_adoption_analysis.sql`](sql/ev_adoption_analysis.sql)
+
 ## 📊 Dashboard Highlights
 
 ### 1. EV Overview
